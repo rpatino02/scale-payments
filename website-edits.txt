@@ -1,0 +1,95 @@
+website-edits.txt
+
+
+home page:
+
+- edit picture
+  don't include transaction cost '2.9%...
+  
+
+
+- solutions:
+  
+  website:
+  24/7 customer service (massive)
+  next-day funding (meh)
+  secured credit card processing (meh)
+  real-time reporting
+  POS e-commerce integration
+  free pos systems / free terminal & readers
+
+  replit:
+  card processing
+  online payments
+  mobile payments
+  fraud protection (3d security?)
+  instant settlements
+  pos systems (free ?)
+
+
+  not included:
+  chargeback handling (massive!!), 95% win rate
+
+
+  summary:
+  
+  normal : 
+  card processing
+  online payments
+  mobile payments
+  fraud protection (3d security?)
+  instant settlements
+  pos systems (free ?)
+
+  huge:
+  24/7 customer service
+  chargebacks
+
+
+-machines that we use:  (are there any others?)
+- poynt
+  all clover
+  all valorpay
+
+  online payments
+  gas station / petro stations (how many does she actually have?)
+-dual pricing doesn't really get to the point
+
+
+
+todo / questions:
+- i don't see valor pay on the solutions page
+  tawk.io banner doens't go away naturally after sometime
+
+  add different languages to the website?
+
+- should list all the machines out (with use cases)
+  like restaurants use this or auto retail, nail salons etc.
+
+
+- no more poynt system, remove
+
+
+- take off free for the pos systems and terminal / readers
+
+
+new flow:
+- people actually using the pos systems like a collage
+
+- add multiple language support
+
+- for about put a small business
+
+- pages for auto retail / food service, etc. (targeted marketing for each)
+  maybe also for higher ticket biz like restaurants and construction
+
+
+  in solutions:
+    make a page for each of the biz types ^^^
+
+
+
+
+
+
+

@@ -1,0 +1,32 @@
+
+scalepayments_plan.txt
+
+todo:
+- film for michael
+    update questions for michael
+- update his website
+- update olya's website
+- create simple website add-in for online ordering that processes through us
+
+-update marketing:
+  curretn:
+  - cash discoutn flyer
+    - auto retail version
+      food service one
+
+resources:
+-  valorpay: https://valorpaytech.com/resources/partner-materials-and-training/
+-  scalepayments: https://scalepayments.com/
+-  replit site for site transformation: https://replit.com/@ryanpatino02/SiteCrafter
+
+-simple talk: 
+  - dashboard link: https://app.simpletalk.ai/v2/location/zyfQOebUk4NuiFDb3FpO/dashboard
+  - usernmae: helloWorld1234!
+
+pos systems:
+- valor pay 
+- clover
+- exatouch pos
+
+
+
